@@ -1,0 +1,21 @@
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.csproj.AssemblyReference.cache
+D:\C# Files\Hostel Management System\obj\Debug\HostelManagementSystem.LoginForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\HostelManagementSystem.MainForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.Properties.Resources.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.StudentsForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.csproj.GenerateResource.cache
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.csproj.CoreCompileInputs.cache
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.AllocationsForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.AttendanceForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.FeesForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.RoomsForm.resources
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.UsersForm.resources
+D:\C# Files\Hostel Management System\bin\Debug\HostelDB.mdf
+D:\C# Files\Hostel Management System\bin\Debug\HostelDB_log.ldf
+D:\C# Files\Hostel Management System\bin\Debug\Hostel Management System.exe.config
+D:\C# Files\Hostel Management System\bin\Debug\Hostel Management System.exe
+D:\C# Files\Hostel Management System\bin\Debug\Hostel Management System.pdb
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.exe
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.pdb
+D:\C# Files\Hostel Management System\obj\Debug\Hostel Management System.exe.config
+D:\C# Files\Hostel Management System\obj\Debug\Hostel_Management_System.StudentDashboardForm.resources
